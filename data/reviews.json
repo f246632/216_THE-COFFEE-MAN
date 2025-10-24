@@ -1,0 +1,42 @@
+{
+  "cafe_name": "THE COFFEE MAN",
+  "google_place_id": "ChIJc_AnPIBRqEcR9XoEM6JzOMM",
+  "location": "Leopoldplatz, Wedding, Berlin",
+  "description": "The red wagon of The Coffee Man is the heart chamber of Wedding at Leopoldplatz. A beloved mobile coffee stand offering 20 types of hot beverages.",
+  "specialty": "Guter Kaffee (Good Coffee)",
+  "features": [
+    "Große Auswahl an Teesorten (Large selection of tea varieties)",
+    "Guter Kaffee (Good Coffee)",
+    "20 types of hot beverages",
+    "Coffee from Friedenau coffee roastery",
+    "Drum-roasted beans",
+    "Organic cocoa",
+    "Chai Latte",
+    "Own coffee blend (80/20 Arabica/Robusta)"
+  ],
+  "menu_items": [
+    {
+      "category": "Espresso Drinks",
+      "items": ["Espresso", "Espresso with extra shot", "Americano", "Cappuccino", "Café Latte", "Latte Macchiato"]
+    },
+    {
+      "category": "Hot Beverages",
+      "items": ["Organic Cocoa", "Chai Latte", "Various Tea Varieties"]
+    },
+    {
+      "category": "Coffee Beans",
+      "items": ["The Coffee Man's Own Blend (80/20 Arabica/Robusta) - €8.50"]
+    }
+  ],
+  "operating_hours": "Monday - Friday at Leopoldplatz (U-Bahn exit)",
+  "testimonials": [
+    {
+      "text": "Der Coffee Man ist aus vielen Arbeitstagen nicht mehr wegzudenken. The red wagon is the heart chamber of Wedding at Leopoldplatz.",
+      "source": "Weddingweiser"
+    },
+    {
+      "text": "The Coffee Man knows his regular customers and their preferences, which saves many Wedding residents from lengthy ordering.",
+      "source": "Local Review"
+    }
+  ]
+}
